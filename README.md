@@ -1,5 +1,7 @@
 # People's Bank of China Exchange Rates API — pboc-exchange-rate
 
+English | [简体中文](./README-zh-CN.md)
+
 [![npm version](https://img.shields.io/npm/v/pboc-exchange-rate.svg)](https://www.npmjs.com/package/pboc-exchange-rate)
 [![license](https://img.shields.io/npm/l/pboc-exchange-rate.svg)](https://github.com/AllRates-Today/pboc-exchange-rate/blob/main/LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](https://www.npmjs.com/package/pboc-exchange-rate)
