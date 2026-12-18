@@ -34,35 +34,35 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by People's Bank of China — 25 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by People's Bank of China — 25 rates. Updated 2026-12-18.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | CNY | reference | 4.2948 |
-| CAD | CNY | reference | 4.6403 |
-| CHF | CNY | reference | 7.6992 |
-| CNY | AED | reference | 0.54657 |
-| CNY | DKK | reference | 1.0427 |
-| CNY | HUF | reference | 51.1871 |
-| CNY | KRW | reference | 201.59 |
-| CNY | MOP | reference | 1.2037 |
-| CNY | MXN | reference | 2.9767 |
-| CNY | MYR | reference | 0.62316 |
-| CNY | NOK | reference | 1.5098 |
-| CNY | PLN | reference | 0.62323 |
-| CNY | RUB | reference | 12.4789 |
-| CNY | SAR | reference | 0.55845 |
-| CNY | SEK | reference | 1.5857 |
-| CNY | THB | reference | 5.059 |
-| CNY | TRY | reference | 7.63393 |
-| CNY | ZAR | reference | 2.6373 |
-| EUR | CNY | reference | 7.167 |
-| GBP | CNY | reference | 8.5733 |
-| HKD | CNY | reference | 0.85635 |
-| JPY | CNY | reference | 0.041427 |
-| NZD | CNY | reference | 3.5742 |
-| SGD | CNY | reference | 5.1496 |
-| USD | CNY | reference | 6.7087 |
+| AUD | CNY | reference | 4.3204 |
+| CAD | CNY | reference | 4.6413 |
+| CHF | CNY | reference | 7.73 |
+| CNY | AED | reference | 0.54809 |
+| CNY | DKK | reference | 1.0397 |
+| CNY | HUF | reference | 50.8815 |
+| CNY | KRW | reference | 199.73 |
+| CNY | MOP | reference | 1.2041 |
+| CNY | MXN | reference | 2.9721 |
+| CNY | MYR | reference | 0.62295 |
+| CNY | NOK | reference | 1.4942 |
+| CNY | PLN | reference | 0.61846 |
+| CNY | RUB | reference | 12.4491 |
+| CNY | SAR | reference | 0.55983 |
+| CNY | SEK | reference | 1.5736 |
+| CNY | THB | reference | 5.0793 |
+| CNY | TRY | reference | 7.66799 |
+| CNY | ZAR | reference | 2.6363 |
+| EUR | CNY | reference | 7.1905 |
+| GBP | CNY | reference | 8.5711 |
+| HKD | CNY | reference | 0.85591 |
+| JPY | CNY | reference | 0.041495 |
+| NZD | CNY | reference | 3.5831 |
+| SGD | CNY | reference | 5.1517 |
+| USD | CNY | reference | 6.706 |
 
 </details>
 
